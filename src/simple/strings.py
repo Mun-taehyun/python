@@ -1,4 +1,4 @@
-# string.py
+# strings.py
 ## 열거형 ##
 # string tuple list
 # in not in 연산 가능
